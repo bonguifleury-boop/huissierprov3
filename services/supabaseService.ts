@@ -3,8 +3,8 @@ import { createClient } from '@supabase/supabase-js';
 import { BailiffProfile, HistoryItem } from '../types';
 
 // Identifiants mis à jour selon la demande utilisateur
-const supabaseUrl = 'https://tneopdgrlhwslmsvukdd.supabase.co';
-const supabaseKey = 'sb_publishable_1UxIBOCYny5WX-_2CL6Ejg_FBww3yCz';
+const supabaseUrl = 'https://iqrhruobjnhhefxtwihg.supabase.co';
+const supabaseKey = 'sb_publishable_t8WCgB2JihxqB9yeaAxbeQ_orPkSg3p';
 
 export const supabase = createClient(supabaseUrl, supabaseKey);
 
