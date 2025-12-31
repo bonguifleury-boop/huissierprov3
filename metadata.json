@@ -1,0 +1,9 @@
+
+{
+  "name": "HuissierTech Assistant",
+  "description": "Plateforme d'automatisation juridique pour Huissiers de Justice (France & Congo). Génération de modèles d'actes et analyse de dossiers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
